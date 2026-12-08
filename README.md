@@ -1,10 +1,10 @@
 
 
-\# Akıllı Ev Yönetim Sistemi
+ Akıllı Ev Yönetim Sistemi
 
 
 
-\# Hafta 3 - Bildirim Sistemi
+Hafta 3 - Bildirim Sistemi
 
 
 
@@ -36,19 +36,19 @@ Main metodunda KonsolBildirimServisi nesnesini oluşturdum ve constructor üzeri
 
 
 
-\- SRP (Tek Sorumluluk Prensibi):\*\* Menü, cihaz yönetimi ve bildirim gönderme işlemlerini ayrı sınıflarda tuttum.
+\- SRP (Tek Sorumluluk Prensibi): Menü, cihaz yönetimi ve bildirim gönderme işlemlerini ayrı sınıflarda tuttum.
 
 
 
-\- OCP (Açık/Kapalı Prensibi):\*\* CihazYoneticisi sınıfını değiştirmeden yeni bildirim servislerinin eklenebilmesini sağladım.
+\- OCP (Açık/Kapalı Prensibi): CihazYoneticisi sınıfını değiştirmeden yeni bildirim servislerinin eklenebilmesini sağladım.
 
 
 
-\- LSP (Liskov Yerine Geçme Prensibi):\*\* Lamba, Klima ve GuvenlikSistemi nesnelerini ortak Cihaz türü üzerinden kullanarak açma, kapatma ve listeleme işlemlerini gerçekleştirdim.
+\- LSP (Liskov Yerine Geçme Prensibi): Lamba, Klima ve GuvenlikSistemi nesnelerini ortak Cihaz türü üzerinden kullanarak açma, kapatma ve listeleme işlemlerini gerçekleştirdim.
 
 
 
-\- ISP (Arayüz Ayırma Prensibi):\*\* IAyarlanabilir interface'ini yalnızca Lamba ve Klima sınıflarında kullandım. Güvenlik sistemini ihtiyaç duymadığı bir metodu gerçekleştirmek zorunda bırakmadım.
+\- ISP (Arayüz Ayırma Prensibi):IAyarlanabilir interface'ini yalnızca Lamba ve Klima sınıflarında kullandım. Güvenlik sistemini ihtiyaç duymadığı bir metodu gerçekleştirmek zorunda bırakmadım.
 
 
 
