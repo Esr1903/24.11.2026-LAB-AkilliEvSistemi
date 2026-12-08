@@ -48,11 +48,11 @@ Main metodunda KonsolBildirimServisi nesnesini oluşturdum ve constructor üzeri
 
 
 
-\- ISP (Arayüz Ayırma Prensibi):IAyarlanabilir interface'ini yalnızca Lamba ve Klima sınıflarında kullandım. Güvenlik sistemini ihtiyaç duymadığı bir metodu gerçekleştirmek zorunda bırakmadım.
+\- ISP (Arayüz Ayırma Prensibi): IAyarlanabilir interface'ini yalnızca Lamba ve Klima sınıflarında kullandım. Güvenlik sistemini ihtiyaç duymadığı bir metodu gerçekleştirmek zorunda bırakmadım.
 
 
 
-\- DIP (Bağımlılığın Tersine Çevrilmesi Prensibi):\*\* CihazYoneticisi sınıfının doğrudan KonsolBildirimServisine değil, IBildirimServisi interface'ine bağımlı olmasını sağladım.
+\- DIP (Bağımlılığın Tersine Çevrilmesi Prensibi): CihazYoneticisi sınıfının doğrudan KonsolBildirimServisine değil, IBildirimServisi interface'ine bağımlı olmasını sağladım.
 
 
 
