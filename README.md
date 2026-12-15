@@ -76,6 +76,4 @@ Programı çalıştırmak için:
 
 Program açıldıktan sonra menüdeki seçenekler kullanılarak cihaz işlemleri, senaryolar ve işlem geçmişi yönetilebilir. İşlem geçmişi dosyası Hafta4/bin/Debug klasöründe otomatik olarak oluşturulur.
 
-### Final Kontrolü
-
-Hocanın belirttiği 8 final testini ve 9 hatalı giriş kontrolünü gerçekleştirdim. Testlerin tamamı başarılı oldu. Ayrıca gece senaryosunun, yeni cihaz ekleme işleminin ve dosya kayıtlarının doğru çalıştığını kontrol ettim.
+**Ek Not:** Ayrıca hocamızın belirttiği 8 final testini ve 9 hatalı giriş kontrolünü gerçekleştirdim. Testlerin tamamı başarılı oldu ve gece senaryosunun, yeni cihaz ekleme işleminin ve dosya kayıtlarının doğru çalıştığını kontrol ettim.
